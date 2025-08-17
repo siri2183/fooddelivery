@@ -1,8 +1,32 @@
-# React + Vite
+ Food Delivery Website (React.js)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive **food delivery website** built with **React.js**, showcasing menus, pricing, and smooth checkout functionality.  
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+🔗 [View Live](https://siri2183.github.io/fooddelivery/)  
+🔗 [GitHub Repository](https://github.com/siri2183/fooddelivery)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
+- React.js  
+- JavaScript (ES6+)  
+- HTML5, CSS3  
+- Netlify (Deployment)  
+
+## ✨ Features
+- 📋 Dynamic menu with food images, prices, and details  
+- 🛒 Cart & order management system  
+- ⚡ Smooth checkout flow  
+- 📱 Fully responsive design  
+- 🔄 Modular components using React Hooks  
+
+
+## ⚡ Setup Instructions
+```bash
+# Clone the repository
+git clone https://github.com/siri2183/fooddelivery.git
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
